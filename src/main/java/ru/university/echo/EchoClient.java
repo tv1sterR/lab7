@@ -7,7 +7,7 @@ import java.nio.charset.StandardCharsets;
 
 public class EchoClient {
 
-    private static final String HOST = "localhost"; // позже можно заменить на IP
+    private static final String HOST = ""; // позже можно заменить на IP
     private static final int PORT = 12345;
 
     public static void main(String[] args) {
